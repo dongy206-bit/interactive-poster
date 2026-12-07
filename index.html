@@ -9,105 +9,103 @@
 </head>
 <body>
 
-  <header class="sign">
-    <p class="artist">Harry Styles</p>
-    <h1 class="tour">Open <em>House</em></h1>
-    <p class="subtitle">World Tour 2027</p>
-    <p class="intro">Seven cities, seven rooms. Every room is upside down but take a closer look.</p>
-    <p class="info">Featuring Simon Cowell</p>
-    <p class="info">presented by Live Nation</p>
-    <p class="info"><a href="https://www.hstyles.co.uk" target="_blank">hstyles.co.uk</a></p>
-  </header>
+  <input type="checkbox" id="lights" class="switch">
 
-  <main class="house">
+  <div class="door">
+    <p class="nameplate">Harry Styles</p>
+    <h1 class="tour">Open <span>House</span></h1>
+    <p class="house-number">2027</p>
+    <label for="lights" class="note">CLICK HERE! turn up the volume and turn on the lights</label>
+    <div class="doormat">
+      <p>Featuring Simon Cowell</p>
+      <p>Presented by Live Nation</p>
+      <p><a href="https://www.hstyles.co.uk" target="_blank">hstyles.co.uk</a></p>
+    </div>
+  </div>
+
+  <div class="house">
     <img class="house-picture" src="house.png" alt="A dollhouse cut open to show its rooms">
 
-      <article class="stop paris" tabindex="0">
-        <div class="room">
-          <img src="paris.png" alt="">
-          <div class="label">
-            <p class="date">Fri Apr 2</p>
-            <h2 class="city">Paris</h2>
-            <p class="venue">L'Olympia</p>
-            <a class="tickets" href="https://www.hstyles.co.uk" target="_blank">Tickets</a>
-          </div>
+    <div class="stop paris">
+      <div class="room">
+        <img src="paris.png" alt="">
+        <div class="tag">
+          <p class="date">Fri Apr 2</p>
+          <h2 class="city">Paris</h2>
+          <p class="venue">L'Olympia</p>
+          <a class="tickets" href="https://www.hstyles.co.uk" target="_blank">Tickets</a>
         </div>
-      </article>
-
-      <article class="stop london" tabindex="0">
-        <div class="room">
-          <img src="london.png" alt="">
-          <div class="label">
-            <p class="date">Sat Apr 10</p>
-            <h2 class="city">London</h2>
-            <p class="venue">Royal Albert Hall</p>
-            <a class="tickets" href="https://www.hstyles.co.uk" target="_blank">Tickets</a>
-          </div>
+      </div>
+    </div>
+    <div class="stop london sold-out">
+      <div class="room">
+        <img src="london.png" alt="">
+        <div class="tag">
+          <p class="date">Sat Apr 10</p>
+          <h2 class="city">London</h2>
+          <p class="venue">Royal Albert Hall</p>
+          <p class="tickets">Sold out</p>
         </div>
-      </article>
-
-      <article class="stop rome" tabindex="0">
-        <div class="room">
-          <img src="rome.png" alt="">
-          <div class="label">
-            <p class="date">Thu Apr 22</p>
-            <h2 class="city">Rome</h2>
-            <p class="venue">Auditorium Parco della Musica Ennio Morricone</p>
-            <a class="tickets" href="https://www.hstyles.co.uk" target="_blank">Tickets</a>
-          </div>
+      </div>
+    </div>
+    <div class="stop rome">
+      <div class="room">
+        <img src="rome.png" alt="">
+        <div class="tag">
+          <p class="date">Thu Apr 22</p>
+          <h2 class="city">Rome</h2>
+          <p class="venue">Auditorium Parco della Musica</p>
+          <a class="tickets" href="https://www.hstyles.co.uk" target="_blank">Tickets</a>
         </div>
-      </article>
-
-      <article class="stop oslo" tabindex="0">
-        <div class="room">
-          <img src="oslo.png" alt="">
-          <div class="label">
-            <p class="date">Sat May 1</p>
-            <h2 class="city">Oslo</h2>
-            <p class="venue">Sentrum Scene</p>
-            <a class="tickets" href="https://www.hstyles.co.uk" target="_blank">Tickets</a>
-          </div>
+      </div>
+    </div>
+    <div class="stop oslo">
+      <div class="room">
+        <img src="oslo.png" alt="">
+        <div class="tag">
+          <p class="date">Sat May 1</p>
+          <h2 class="city">Oslo</h2>
+          <p class="venue">Sentrum Scene</p>
+          <a class="tickets" href="https://www.hstyles.co.uk" target="_blank">Tickets</a>
         </div>
-      </article>
-
-      <article class="stop tokyo" tabindex="0">
-        <div class="room">
-          <img src="tokyo.png" alt="">
-          <div class="label">
-            <p class="date">Fri May 14</p>
-            <h2 class="city">Tokyo</h2>
-            <p class="venue">Nippon Budokan</p>
-            <a class="tickets" href="https://www.hstyles.co.uk" target="_blank">Tickets</a>
-          </div>
+      </div>
+    </div>
+    <div class="stop tokyo">
+      <div class="room">
+        <img src="tokyo.png" alt="">
+        <div class="tag">
+          <p class="date">Fri May 14</p>
+          <h2 class="city">Tokyo</h2>
+          <p class="venue">Nippon Budokan</p>
+          <a class="tickets" href="https://www.hstyles.co.uk" target="_blank">Tickets</a>
         </div>
-      </article>
-
-      <article class="stop los-angeles" tabindex="0">
-        <div class="room">
-          <img src="los-angeles.png" alt="">
-          <div class="label">
-            <p class="date">Sat May 29</p>
-            <h2 class="city">Los Angeles</h2>
-            <p class="venue">The Forum</p>
-            <a class="tickets" href="https://www.hstyles.co.uk" target="_blank">Tickets</a>
-          </div>
+      </div>
+    </div>
+    <div class="stop los-angeles">
+      <div class="room">
+        <img src="los-angeles.png" alt="">
+        <div class="tag">
+          <p class="date">Sat May 29</p>
+          <h2 class="city">Los Angeles</h2>
+          <p class="venue">The Forum</p>
+          <a class="tickets" href="https://www.hstyles.co.uk" target="_blank">Tickets</a>
         </div>
-      </article>
-
-      <article class="stop new-york" tabindex="0">
-        <div class="room">
-          <img src="new-york.png" alt="">
-          <div class="label">
-            <p class="date">Fri Jun 11</p>
-            <h2 class="city">New York</h2>
-            <p class="venue">Madison Square Garden</p>
-            <a class="tickets" href="https://www.hstyles.co.uk" target="_blank">Tickets</a>
-          </div>
+      </div>
+    </div>
+    <div class="stop new-york sold-out">
+      <div class="room">
+        <img src="new-york.png" alt="">
+        <div class="tag">
+          <p class="date">Fri Jun 11</p>
+          <h2 class="city">New York</h2>
+          <p class="venue">Madison Square Garden</p>
+          <p class="tickets">Sold out</p>
         </div>
-      </article>
+      </div>
+    </div>
 
     <img class="house-frame" src="house-frame.png" alt="">
-  </main>
+  </div>
 
 </body>
 </html>

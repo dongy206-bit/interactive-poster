@@ -1,4 +1,3 @@
-
 * {
   box-sizing: border-box;
 }
@@ -7,8 +6,8 @@ body {
   margin: 0;
   padding: 48px 24px;
   min-height: 100vh;
-  background-color: #efe8d6;      
-  color: #3b2412;                 
+  background-color: #efe8d6;
+  color: #3b2412;
   font-family: "DM Mono", monospace;
   display: flex;
   flex-wrap: wrap;
@@ -17,77 +16,88 @@ body {
   gap: 56px;
 }
 
-.sign {
-  flex-grow: 0;
-  flex-shrink: 1;
-  flex-basis: 300px;
-  max-width: 300px;
-  padding: 28px 26px 30px;
+.door {
+  width: 300px;
+  padding: 30px 26px 0;
   background-color: #f6f1e4;
-  border: 8px solid #d8cfb3;      
-  border-bottom: 14px solid #b8834a; 
+  border: 8px solid #d8cfb3;
+  border-bottom: none;
 }
 
-.artist {
+.nameplate {
   display: inline-block;
-  transform: rotate(180deg);
   margin: 0;
-  font-size: 11px;
-  letter-spacing: 0.35em;
-  text-transform: uppercase;
+  padding: 4px 14px;
+  background-color: #c9a44c;
+  border: 2px solid #8f7130;
+  border-radius: 3px;
+  font-family: "Young Serif", serif;
+  font-size: 14px;
+  color: #3a2a0c;
 }
 
 .tour {
-  margin: 14px 0 0;
+  margin: 18px 0 0;
   font-family: "Young Serif", serif;
-  font-weight: 400;
+  font-weight: 700;
   font-size: 48px;
   line-height: 1;
 }
 
-.tour em {
-  font-style: normal;
-  color: #b3511b;                  
+.tour span {
+  color: #b3511b;
 }
 
-.subtitle {
+.house-number {
   display: inline-block;
-  margin: 16px 0 18px;
-  padding: 3px 8px;
-  background-color: #6f8459;      
-  color: #f6f1e4;
-  font-size: 10px;
-  letter-spacing: 0.25em;
-  text-transform: uppercase;
-}
-
-.intro {
-  margin: 0 0 18px;
-  padding-bottom: 18px;
-  border-bottom: 1px solid #3b2412;
+  margin: 14px 0 0;
+  padding: 2px 10px;
+  border: 2px solid #3b2412;
+  border-radius: 40px;
   font-family: "Young Serif", serif;
-  font-size: 15px;
-  line-height: 1.5;
+  font-size: 16px;
 }
 
-.info {
+.switch {
+  display: none;
+}
+
+.note {
+  display: block;
+  cursor: pointer;
+  margin: 22px 0 24px;
+  padding: 12px 14px;
+  background-color: #fffaf0;
+  border: 1px solid #d8cfb3;
+  transform: rotate(-1.5deg);
+  font-family: "Caveat", cursive;
+  font-size: 20px;
+  line-height: 1.2;
+}
+
+.doormat {
+  margin: 0 -26px;
+  padding: 12px 26px;
+  background-color: #b8834a;
+  color: #f6f1e4;
+}
+
+.doormat p {
   margin: 0;
   font-size: 10px;
   line-height: 2;
-  letter-spacing: 0.15em;
+  letter-spacing: 1px;
   text-transform: uppercase;
 }
 
-.info a {
-  color: #b3511b;
+.doormat a {
+  color: #f6f1e4;
 }
 
 .house {
   position: relative;
-  flex-grow: 1;
-  flex-shrink: 1;
-  flex-basis: 520px;
-  max-width: 780px;
+  width: 780px;
+  max-width: 100%;
 }
 
 .house-picture {
@@ -107,19 +117,58 @@ body {
 
 .stop {
   position: absolute;
-  z-index: 1;          
-  overflow: hidden;   
-  outline: none;
+  z-index: 1;
+  overflow: hidden;
 }
 
-.paris       { top: 1.1%; left: 22.2%; width: 28.7%; height: 19.7%; }
-.london      { top: 1.1%; left: 49.6%; width: 28.4%; height: 19.7%; }
-.rome        { top: 21.8%; left: 7.9%; width: 32.0%; height: 22.2%; }
-.oslo        { top: 21.5%; left: 38.4%; width: 23.6%; height: 22.8%; }
-.tokyo       { top: 21.8%; left: 61.1%; width: 31.3%; height: 22.2%; }
-.los-angeles { top: 44.8%; left: 6.7%; width: 44.2%; height: 25.8%; }
-.new-york    { top: 71.3%; left: 63.8%; width: 30.2%; height: 26.7%; }
+.paris {
+  top: 1.1%;
+  left: 22.2%;
+  width: 28.7%;
+  height: 19.7%;
+}
 
+.london {
+  top: 1.1%;
+  left: 49.6%;
+  width: 28.4%;
+  height: 19.7%;
+}
+
+.rome {
+  top: 21.8%;
+  left: 7.9%;
+  width: 32%;
+  height: 22.2%;
+}
+
+.oslo {
+  top: 21.5%;
+  left: 38.4%;
+  width: 23.6%;
+  height: 22.8%;
+}
+
+.tokyo {
+  top: 21.8%;
+  left: 61.1%;
+  width: 31.3%;
+  height: 22.2%;
+}
+
+.los-angeles {
+  top: 44.8%;
+  left: 6.7%;
+  width: 44.2%;
+  height: 25.8%;
+}
+
+.new-york {
+  top: 71.3%;
+  left: 63.8%;
+  width: 30.2%;
+  height: 26.7%;
+}
 
 .room {
   position: relative;
@@ -129,51 +178,117 @@ body {
   transition: transform 0.8s;
 }
 
+.los-angeles .room {
+  transform: rotate(-180deg);
+}
+
 .room img {
   display: block;
   width: 100%;
   height: 100%;
 }
 
-.stop:hover .room,
-.stop:focus-within .room {
+.room::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(25, 15, 8, 0.45);
+  transition: background-color 0.8s, box-shadow 0.8s;
+}
+
+.stop:hover .room {
   transform: rotate(0deg);
 }
 
-.label {
-  position: absolute;
-  top: 14%;
-  left: 12%;
-  width: 76%;
-  color: #24160a;                 
-
-  text-shadow:
-    0 0 3px #f6f1e4,
-    0 0 6px #f6f1e4,
-    0 0 12px rgba(246, 241, 228, 0.9);
+.stop:hover .room::after {
+  background-color: transparent;
 }
 
-.paris .label {
+.paris:hover .room::after {
+  box-shadow: inset 0 0 40px #e5484d;
+  animation: flicker 0.9s;
+}
+
+.rome:hover .room::after {
+  box-shadow: inset 0 0 40px #e07b39;
+}
+
+.oslo:hover .room::after {
+  box-shadow: inset 0 0 40px #a8d8ff;
+}
+
+.tokyo:hover .room::after {
+  box-shadow: inset 0 0 40px #fff6e0;
+}
+
+.los-angeles:hover .room::after {
+  box-shadow: inset 0 0 40px #ffb347;
+}
+
+@keyframes flicker {
+  0% {
+    background-color: rgba(25, 15, 8, 0.45);
+  }
+  20% {
+    background-color: transparent;
+  }
+  30% {
+    background-color: rgba(25, 15, 8, 0.45);
+  }
+  50% {
+    background-color: transparent;
+  }
+  60% {
+    background-color: rgba(25, 15, 8, 0.45);
+  }
+  100% {
+    background-color: transparent;
+  }
+}
+
+.tag {
+  position: absolute;
+  top: 12%;
+  left: 10%;
+  z-index: 1;
+  padding: 6px 10px 8px;
+  background-color: #f6f1e4;
+  border: 1px solid #d8cfb3;
+  transform: rotate(-2deg);
+}
+
+.paris .tag,
+.rome .tag {
   left: 24%;
+}
+
+.tag::before {
+  content: "";
+  position: absolute;
+  top: -5px;
+  left: 50%;
+  width: 9px;
+  height: 9px;
+  margin-left: -4px;
+  background-color: #b3511b;
+  border-radius: 50%;
 }
 
 .date {
   margin: 0;
   font-size: 9px;
-  font-weight: 500;
-  letter-spacing: 0.15em;
-  text-transform: uppercase;
+  letter-spacing: 1px;
 }
 
 .city {
-  display: inline-block;
   margin: 0;
   font-family: "Caveat", cursive;
   font-weight: 700;
-  font-size: 32px;
+  font-size: 28px;
   line-height: 1;
-  cursor: pointer;
-  transition: transform 0.8s, color 0.3s;
 }
 
 .venue {
@@ -181,46 +296,145 @@ body {
   margin: 2px 0 0;
   font-size: 8px;
   line-height: 1.4;
-  text-transform: uppercase;
 }
 
 .tickets {
   display: none;
-  margin-top: 4px;
+  margin: 5px 0 0;
   padding: 2px 8px;
   background-color: #b3511b;
   color: #f6f1e4;
   font-size: 8px;
-  letter-spacing: 0.15em;
+  letter-spacing: 1px;
   text-transform: uppercase;
   text-decoration: none;
-  text-shadow: none;
 }
 
-.stop:hover .venue,
-.stop:focus-within .venue {
+.stop:hover .venue {
   display: block;
 }
 
-.stop:hover .tickets,
-.stop:focus-within .tickets {
+.stop:hover .tickets {
   display: inline-block;
 }
 
-.city:hover {
-  color: #b3511b;
-  transform: rotate(360deg);
+.switch:checked ~ .door .note {
+  background-color: #fff3c4;
 }
 
-.city:active {
-  color: #b3511b;
-  transform: rotate(720deg);
+.switch:checked ~ .house .room {
+  transform: rotate(0deg);
 }
 
-@media (max-width: 600px) {
-  .sign { flex-basis: 100%; max-width: 100%; }
-  .date { font-size: 7px; }
-  .city { font-size: 19px; }
-  .venue { font-size: 6px; }
-  .tickets { font-size: 6px; }
+.switch:checked ~ .house .room::after {
+  background-color: transparent;
+}
+
+.switch:checked ~ .house .paris .room::after {
+  box-shadow: inset 0 0 40px #e5484d;
+}
+
+.switch:checked ~ .house .rome .room::after {
+  box-shadow: inset 0 0 40px #e07b39;
+}
+
+.switch:checked ~ .house .oslo .room::after {
+  box-shadow: inset 0 0 40px #a8d8ff;
+}
+
+.switch:checked ~ .house .tokyo .room::after {
+  box-shadow: inset 0 0 40px #fff6e0;
+}
+
+.switch:checked ~ .house .los-angeles .room::after {
+  box-shadow: inset 0 0 40px #ffb347;
+}
+
+.switch:checked ~ .house .venue {
+  display: block;
+}
+
+.switch:checked ~ .house .tickets {
+  display: inline-block;
+}
+
+.sold-out .room,
+.sold-out:hover .room,
+.switch:checked ~ .house .sold-out .room {
+  transform: rotate(180deg);
+}
+
+.sold-out .room::after,
+.sold-out:hover .room::after,
+.switch:checked ~ .house .sold-out .room::after {
+  background-color: rgba(10, 6, 3, 0.78);
+}
+
+.sold-out:hover .tag {
+  transform: rotate(182deg);
+}
+
+.sold-out .tickets {
+  background-color: #3b2412;
+}
+
+.switch:checked ~ .house .sold-out .venue,
+.switch:checked ~ .house .sold-out .tickets {
+  display: none;
+}
+
+@media (max-width: 700px) {
+  body {
+    display: block;
+    padding: 24px 16px;
+  }
+
+  .door {
+    width: 100%;
+  }
+
+  .house {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    padding: 12px;
+    background-color: #d8cfb3;
+    border: 8px solid #b8834a;
+    border-top: none;
+  }
+
+  .house-picture,
+  .house-frame {
+    display: none;
+  }
+
+  .stop {
+    position: static;
+    width: 100%;
+    height: auto;
+  }
+
+  .room img {
+    height: auto;
+  }
+
+  .tag,
+  .paris .tag,
+  .rome .tag {
+    left: 6%;
+  }
+
+  .date {
+    font-size: 11px;
+  }
+
+  .city {
+    font-size: 34px;
+  }
+
+  .venue,
+  .tickets {
+    font-size: 11px;
+  }
 }
